@@ -1,0 +1,5 @@
+- Domain: agent project memory; human confirms hidden rules; no application actors or transactions.
+- npx wrapper: defaults project commands to cwd, detects Python 3.10+, forwards args without shell; install-global resolves CODEX_HOME.
+- init: plan_init -> missing templates + bridges -> apply_plan; preserve memory. --link-skill uses an existing local package.
+- install: skill only; identical files skipped, conflicts rejected; --project-root preflights both targets (contextctl.py).
+- Boot -> verify source -> work -> Auto-Sync; Handoff stops code and checkpoints (SKILL.md). Agent extracts meaning; no daemon.

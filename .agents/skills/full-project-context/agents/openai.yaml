@@ -1,0 +1,4 @@
+interface:
+  display_name: "Full Project Context"
+  short_description: "Keep project memory ready for the next agent"
+  default_prompt: "Use $full-project-context to initialize or refresh this project's memory and prepare its next checkpoint."

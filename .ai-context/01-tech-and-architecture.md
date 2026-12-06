@@ -1,0 +1,5 @@
+- Stack: Node.js 20+ wrapper + Python 3.10+ stdlib; optional cached tiktoken/o200k_base.
+- Source: bin/full-project-context.cjs -> Python scripts/contextctl.py -> init/inventory/check/install -> JSON.
+- AGENTS.md, CLAUDE.md, .cursor/rules/ and .agent/rules/ link source SKILL.md; .agents copy incomplete.
+- Five .ai-context files; Node tests/test_cli.cjs + Python tests/test_contextctl.py; guide README.md; scan references/deep-scan.md.
+- DB/API/external services: N/A. Env names: TIKTOKEN_CACHE_DIR, DATA_GYM_CACHE_DIR, GIT_OPTIONAL_LOCKS.

@@ -1,0 +1,4 @@
+- wrapper: CommonJS Node CLI, no shell interpolation; Python contextctl.py uses stdlib + argparse, snake_case and ContextError; JSON exits 0/1/2.
+- plan_init/plan_copy preflight; preserve memory and text outside markers; reject skill/activation conflicts and escaping symlinks.
+- SKILL.md: bullets; caps 120/150/120/120/90, sum <600, target <=3000 tokens, <=5 done tasks; no secrets.
+- Token count exact only with cached tiktoken; disclose estimate; strict fails without measurement; no network vocabulary loads.

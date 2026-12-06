@@ -1,0 +1,4 @@
+- **Domain & actors:** UNKNOWN; verify project purpose, roles and permission enforcement.
+- **Core workflows:** UNKNOWN; trace entry -> authorization -> service -> persistence -> side effects.
+- **Rules & formulas:** UNKNOWN; cite implementation and tests; use N/A when absent.
+- **States & edge cases:** UNKNOWN; record allowed transitions and rejected actions.

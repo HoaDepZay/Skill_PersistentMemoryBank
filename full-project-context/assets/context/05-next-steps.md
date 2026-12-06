@@ -1,0 +1,3 @@
+- [ ] [P1] Trace source and populate 01/02/03 with evidence; mark gaps explicitly.
+- [ ] [P1] Populate current state from actual working tree and user objective.
+- [ ] [P1] Run memory checks; satisfy line budget and review token measurement.

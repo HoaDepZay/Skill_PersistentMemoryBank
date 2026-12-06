@@ -1,0 +1,5 @@
+- **Architecture:** UNKNOWN; compare representative modules and cite paths/symbols.
+- **Naming:** UNKNOWN; distinguish observed conventions from explicit requirements.
+- **API responses:** UNKNOWN; capture actual success/error shapes or N/A.
+- **Validation, auth & errors:** UNKNOWN; locate enforcement and exception boundaries.
+- **Anti-patterns:** UNKNOWN; record only evidenced or user-confirmed prohibitions.

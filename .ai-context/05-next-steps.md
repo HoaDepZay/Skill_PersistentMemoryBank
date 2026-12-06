@@ -1,0 +1,7 @@
+- [ ] [P1] Deferred: global install + complete .agents copy need host write permission; prior request canceled.
+- [ ] [P1] Complete local `.agents` copy when workspace write permission is available; use `full-project-context/` CLI meanwhile.
+- [ ] [P1] Release: replace YOUR_USER/YOUR_REPO, add LICENSE, tag v0.1.0, push GitHub, test `npx github:...`.
+- [ ] [P2] USER REVIEW: 01/02/03; test actual Claude/Cursor/Antigravity loading.
+- [x] Implement skill/helper/templates and linked project bridges; preserve existing data.
+- [x] Validate Python suite and add Node CLI tests/CI.
+- [x] Verify npm dry-run package excludes project memory, tests and ZIP.

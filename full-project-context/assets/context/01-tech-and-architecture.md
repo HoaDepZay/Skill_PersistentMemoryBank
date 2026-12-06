@@ -1,0 +1,5 @@
+- **Stack & versions:** UNKNOWN; inspect manifests and lockfiles; distinguish declared and resolved versions.
+- **Topology & directories:** UNKNOWN; cite actual entry points and module paths.
+- **Database:** UNKNOWN; list tables/keys/state enums from schema/migrations, or N/A if absent.
+- **Environment & integrations:** UNKNOWN; names and purposes only, never secret values.
+- **Coverage:** Bootstrap templates only; source analysis has not been performed.

@@ -1,0 +1,7 @@
+- **Handoff Summary:** GitHub/npm-style CLI wrapper added; project bridges link skill source.
+  - `npx github:OWNER/REPO#v0.1.0 install` is documented; global install remains optional.
+  - Resume: use full-project-context/SKILL.md and bin/full-project-context.cjs.
+- Checkpoint: 2026-12-06 +07:00; no Git/HEAD; no pre-existing source or running work.
+- New: Node package/wrapper, CI, tests/, README.md, skill source, ZIP, 5 memory files, 4 bridges.
+- Verified: Python 18 tests passed/1 Windows symlink skip; Node 9 tests passed; npm dry-run pack listed 12 release files.
+- Limits: official quick_validate missing PyYAML; exact tokenizer absent; `.agents` is read-only here, so its helper copy remains incomplete; cross-host loading untested.

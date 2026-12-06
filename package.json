@@ -1,0 +1,33 @@
+{
+  "name": "full-project-context",
+  "version": "0.1.0",
+  "description": "Portable project memory and handoff skill for coding agents",
+  "bin": {
+    "full-project-context": "bin/full-project-context.cjs"
+  },
+  "files": [
+    "bin/full-project-context.cjs",
+    "full-project-context/SKILL.md",
+    "full-project-context/agents/openai.yaml",
+    "full-project-context/references/deep-scan.md",
+    "full-project-context/scripts/contextctl.py",
+    "full-project-context/assets/context/*.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/test_cli.cjs",
+    "check": "node bin/full-project-context.cjs check",
+    "pack:check": "npm pack --dry-run --ignore-scripts"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "skill",
+    "project-memory",
+    "codex",
+    "claude",
+    "cursor"
+  ]
+}

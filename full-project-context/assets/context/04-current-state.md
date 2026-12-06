@@ -1,0 +1,9 @@
+- **Handoff Summary:** Bootstrap skeleton created; semantic project scan is pending.
+  - Objective: establish accurate persistent project memory.
+  - Next action: inspect actual source, fill all five files, then run contextctl.py check.
+- **Checkpoint:** UNKNOWN; record time with timezone, branch/HEAD, or no Git.
+- **Active task:** Initial project context extraction.
+- **Recent file changes:** UNKNOWN; inspect working tree; preserve pre-existing user work.
+- **Verification:** Setup only; business behavior has not been verified.
+- **Bugs / blockers / failed attempts:** UNKNOWN; inspect, never invent.
+- **Running work:** UNKNOWN; record only observed commands/processes without secrets.
