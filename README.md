@@ -9,10 +9,10 @@ Yêu cầu: **Node.js 20+** có `npm`/`npx`, **Python 3.10+** và Git để cài
 Trong terminal tại **dự án muốn cài skill**, chạy:
 
 ```sh
-npx --yes github:YOUR_USER/YOUR_REPO#v0.1.0 install
+npx --yes github:HoaDepZay/Skill_PersistentMemoryBank#v0.1.0 install
 ```
 
-Thay `YOUR_USER/YOUR_REPO` bằng repository GitHub chứa dự án này. Repository phải có `package.json`, `bin/` và `full-project-context/` tại gốc, cùng tag `v0.1.0`. Ví dụ trên là mẫu lệnh; repo/tag thực tế cần được chủ dự án phát hành trước.
+Repository phải có `package.json`, `bin/` và `full-project-context/` tại gốc, cùng tag `v0.1.0`. Tag này cần được push lên GitHub trước khi người dùng chạy lệnh.
 
 Lệnh sẽ tạo tại thư mục hiện tại:
 
@@ -43,19 +43,19 @@ Hỗ trợ tự nạp quy tắc tùy cấu hình/phiên bản của host. Nếu 
 
 ```sh
 # Kiểm tra bộ nhớ của dự án hiện tại
-npx --yes github:YOUR_USER/YOUR_REPO#v0.1.0 check
+npx --yes github:HoaDepZay/Skill_PersistentMemoryBank#v0.1.0 check
 
 # Liệt kê cấu trúc và trạng thái Git
-npx --yes github:YOUR_USER/YOUR_REPO#v0.1.0 inventory
+npx --yes github:HoaDepZay/Skill_PersistentMemoryBank#v0.1.0 inventory
 
 # Chỉ định một dự án khác
-npx --yes github:YOUR_USER/YOUR_REPO#v0.1.0 install --root ./another-project
+npx --yes github:HoaDepZay/Skill_PersistentMemoryBank#v0.1.0 install --root ./another-project
 
 # Cài skill global cho Codex
-npx --yes github:YOUR_USER/YOUR_REPO#v0.1.0 install-global
+npx --yes github:HoaDepZay/Skill_PersistentMemoryBank#v0.1.0 install-global
 
 # Xem trợ giúp
-npx --yes github:YOUR_USER/YOUR_REPO#v0.1.0 --help
+npx --yes github:HoaDepZay/Skill_PersistentMemoryBank#v0.1.0 --help
 ```
 
 `install-global` dùng `<CODEX_HOME>/skills/full-project-context` khi có `CODEX_HOME`, mặc định là `~/.codex/skills/full-project-context`. Dùng `--destination <path>` để chọn vị trí khác; thêm `--project-root <path>` nếu muốn khởi tạo dự án cùng lần cài global. Vẫn cần bộ nhớ và hướng dẫn tại từng dự án để agent có ngữ cảnh riêng.
@@ -64,7 +64,7 @@ Nếu không tìm thấy Python, chỉ định **đường dẫn executable**, v
 
 ```powershell
 $env:FULL_PROJECT_CONTEXT_PYTHON = 'C:\Python313\python.exe'
-npx --yes github:YOUR_USER/YOUR_REPO#v0.1.0 install
+npx --yes github:HoaDepZay/Skill_PersistentMemoryBank#v0.1.0 install
 ```
 
 Khi bàn giao cho agent khác, gửi: `Chốt context: dừng code, cập nhật .ai-context và ghi chính xác bước tiếp theo.`
@@ -82,7 +82,7 @@ Khi bàn giao cho agent khác, gửi: `Chốt context: dừng code, cập nhật
    git push origin v0.1.0
    ```
 
-3. Thay `YOUR_USER/YOUR_REPO` trong tài liệu bằng repo thật. Người dùng có thể chạy lệnh `npx` từ GitHub ngay sau khi repo/tag truy cập được; **không cần đăng lên npm** để dùng cách này. Dùng tag cố định giúp chọn chính xác phiên bản phát hành.
+3. Người dùng có thể chạy lệnh `npx` từ GitHub ngay sau khi repo/tag truy cập được; **không cần đăng lên npm** để dùng cách này. Dùng tag cố định giúp chọn chính xác phiên bản phát hành.
 
 Muốn có lệnh ngắn qua npm registry, chọn tên package còn trống hoặc dùng scope của bạn (ví dụ `@YOUR_SCOPE/full-project-context`), sửa trường `name`, đăng nhập npm rồi chạy:
 

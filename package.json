@@ -2,6 +2,14 @@
   "name": "full-project-context",
   "version": "0.1.0",
   "description": "Portable project memory and handoff skill for coding agents",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HoaDepZay/Skill_PersistentMemoryBank.git"
+  },
+  "homepage": "https://github.com/HoaDepZay/Skill_PersistentMemoryBank#readme",
+  "bugs": {
+    "url": "https://github.com/HoaDepZay/Skill_PersistentMemoryBank/issues"
+  },
   "bin": {
     "full-project-context": "bin/full-project-context.cjs"
   },
